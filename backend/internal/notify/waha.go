@@ -84,15 +84,32 @@ func notifyWebsiteOrder(alert OrderAlert) {
 		return
 	}
 
-	client := &http.Client{Timeout: 10 * time.Second}
+	client := &http.Client{Timeout: 20 * time.Second}
 	body := FormatOrderAlert(alert)
-	for _, to := range phones {
-		if err := sendWahaText(client, baseURL, apiKey, session, to, body); err != nil {
+	for i, to := range phones {
+		// Stagger sends: firing multiple messages in the same instant through one
+		// WhatsApp Web session can get the later ones silently dropped by WhatsApp.
+		if i > 0 {
+			time.Sleep(2 * time.Second)
+		}
+		if err := sendWahaTextRetrying(client, baseURL, apiKey, session, to, body); err != nil {
 			log.Printf("whatsapp notify: send failed for order %s to %s: %v", alert.OrderID, to, err)
 			continue
 		}
 		log.Printf("whatsapp notify: sent for order %s to %s", alert.OrderID, to)
 	}
+}
+
+// sendWahaTextRetrying retries once after a short backoff — a single transient
+// failure (cold WAHA instance, brief network blip) should not silently drop an
+// order alert to one recipient while the other recipient's send succeeds.
+func sendWahaTextRetrying(client *http.Client, baseURL, apiKey, session, to, body string) error {
+	err := sendWahaText(client, baseURL, apiKey, session, to, body)
+	if err == nil {
+		return nil
+	}
+	time.Sleep(3 * time.Second)
+	return sendWahaText(client, baseURL, apiKey, session, to, body)
 }
 
 // SendWhatsAppText sends a plain-text WhatsApp message to one recipient.
