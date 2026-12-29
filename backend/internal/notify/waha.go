@@ -66,14 +66,6 @@ func NotifyWebsiteOrderAsync(alert OrderAlert) {
 	go notifyWebsiteOrder(alert)
 }
 
-// NotifyNewOrderAsync keeps a minimal fallback for older call sites / tests.
-func NotifyNewOrderAsync(orderID uuid.UUID, grandTotal int) {
-	NotifyWebsiteOrderAsync(OrderAlert{
-		OrderID:    orderID,
-		GrandTotal: grandTotal,
-	})
-}
-
 func notifyWebsiteOrder(alert OrderAlert) {
 	baseURL, apiKey, session, ok := wahaConfig()
 	phones := ownerPhones()
@@ -83,6 +75,9 @@ func notifyWebsiteOrder(alert OrderAlert) {
 		})
 		return
 	}
+	// Surfaces a misconfigured WHATSAPP_OWNER_PHONE: if it's unset only the
+	// hardcoded shop number is in this list, and the owner never gets alerts.
+	log.Printf("whatsapp notify: order %s -> %d phone(s): %v", alert.OrderID, len(phones), phones)
 
 	client := &http.Client{Timeout: 20 * time.Second}
 	body := FormatOrderAlert(alert)
@@ -100,16 +95,20 @@ func notifyWebsiteOrder(alert OrderAlert) {
 	}
 }
 
-// sendWahaTextRetrying retries once after a short backoff — a single transient
+// sendWahaTextRetrying retries up to twice with a short backoff — a transient
 // failure (cold WAHA instance, brief network blip) should not silently drop an
-// order alert to one recipient while the other recipient's send succeeds.
+// order alert to one recipient while another recipient's send succeeds.
 func sendWahaTextRetrying(client *http.Client, baseURL, apiKey, session, to, body string) error {
-	err := sendWahaText(client, baseURL, apiKey, session, to, body)
-	if err == nil {
-		return nil
+	var err error
+	for attempt := 0; attempt < 3; attempt++ {
+		if attempt > 0 {
+			time.Sleep(3 * time.Second)
+		}
+		if err = sendWahaText(client, baseURL, apiKey, session, to, body); err == nil {
+			return nil
+		}
 	}
-	time.Sleep(3 * time.Second)
-	return sendWahaText(client, baseURL, apiKey, session, to, body)
+	return err
 }
 
 // SendWhatsAppText sends a plain-text WhatsApp message to one recipient.
@@ -185,7 +184,7 @@ func wahaConfig() (baseURL, apiKey, session string, ok bool) {
 }
 
 // FormatOrderAlert renders the human-readable order alert body shown to the shop.
-// Exported so Telegram (and other channels) can reuse it.
+// Exported for tests.
 func FormatOrderAlert(a OrderAlert) string {
 	ref := strings.TrimSpace(a.OrderNumber)
 	if ref == "" {

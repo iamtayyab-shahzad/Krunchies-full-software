@@ -10,8 +10,7 @@ import (
 	"github.com/google/uuid"
 )
 
-func TestNotifyNewOrderAsync_NoEnvNoPanic(t *testing.T) {
-	NotifyNewOrderAsync(uuid.New(), 1500)
+func TestNotifyWebsiteOrderAsync_NoEnvNoPanic(t *testing.T) {
 	NotifyWebsiteOrderAsync(OrderAlert{OrderID: uuid.New(), GrandTotal: 1500})
 }
 
