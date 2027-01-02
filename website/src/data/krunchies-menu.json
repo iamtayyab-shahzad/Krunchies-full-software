@@ -174,7 +174,12 @@
       "description": "Fresh mango shake.",
       "image": "/products/shakes/mango-shake.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000002",
@@ -183,7 +188,12 @@
       "description": "Fresh apple shake.",
       "image": "/products/shakes/apple-shake.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000003",
@@ -192,7 +202,12 @@
       "description": "Fresh banana shake.",
       "image": "/products/shakes/banana-shake.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000007",
@@ -201,7 +216,12 @@
       "description": "Creamy pineapple and coconut cooler.",
       "image": "/products/shakes/pino-colaudo.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000005",
@@ -210,16 +230,26 @@
       "description": "Creamy ice cream shake.",
       "image": "/products/shakes/ice-cream-shake.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 350 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 350
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000116",
       "category": "shakes",
       "name": "Dray Shake",
       "description": "Thick dry-fruit shake.",
-      "image": "/products/shakes/dry-shake.webp",
+      "image": "/products/shakes/khoya-khajoor.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 500 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000009",
@@ -228,7 +258,12 @@
       "description": "Khoya and date shake.",
       "image": "/products/shakes/khoya-khajoor.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000008",
@@ -237,7 +272,12 @@
       "description": "Rich date shake.",
       "image": "/products/shakes/khajoor-shake.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000006",
@@ -246,25 +286,40 @@
       "description": "Refreshing mint cooler.",
       "image": "/products/shakes/mint-margretta.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 200 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 200
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000117",
       "category": "shakes",
       "name": "Apple Margrita",
       "description": "Refreshing apple cooler.",
-      "image": "/products/shakes/apple-margrita.webp",
+      "image": "/products/shakes/mint-margretta.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000118",
       "category": "coffee",
       "name": "Hot Coffee",
       "description": "Freshly brewed hot coffee.",
-      "image": "/products/coffee/hot-coffee.webp",
+      "image": "/products/shakes/cold-coffee.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000004",
@@ -273,55 +328,89 @@
       "description": "Chilled creamy coffee.",
       "image": "/products/shakes/cold-coffee.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 350 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 350
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000119",
       "category": "special-tea",
       "name": "Doodh Patti",
       "description": "Classic milk tea.",
-      "image": "/products/tea/doodh-patti.webp",
+      "image": "/products/tea/doodh-pati-tea.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 80 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 80
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000120",
       "category": "special-tea",
       "name": "Kashmiri Tea",
       "description": "Pink Kashmiri tea.",
-      "image": "/products/tea/kashmiri-tea.webp",
+      "image": "/products/tea/tandoori-tea.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 180 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 180
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000121",
       "category": "salad",
       "name": "Russian Salad",
       "description": "Classic creamy Russian salad.",
-      "image": "/products/salad/russian-salad.webp",
+      "image": "/products/pasta/creamy.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 500 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000122",
       "category": "salad",
       "name": "Loutus Magic",
       "description": "Krunchies Loutus Magic salad.",
-      "image": "/products/salad/loutus-magic.webp",
+      "image": "/products/shakes/ice-cream-shake.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 650 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 650
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000123",
       "category": "salad",
       "name": "Sweet Pizza",
       "description": "Krunchies Sweet Pizza.",
-      "image": "/products/salad/sweet-pizza.webp",
+      "image": "/products/pizzas/margarita.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1000 },
-        { "name": "L", "price": 1400 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "M",
+          "price": 1000
+        },
+        {
+          "name": "L",
+          "price": 1400
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -331,7 +420,12 @@
       "description": "Pasta in a rich creamy cheese sauce.",
       "image": "/products/pasta/creamy.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 650 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 650
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000013",
@@ -340,7 +434,12 @@
       "description": "Loaded pasta with chicken and sauce.",
       "image": "/products/pasta/loaded.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 600 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 600
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000015",
@@ -349,7 +448,12 @@
       "description": "Pasta in a tangy red sauce.",
       "image": "/products/pasta/red-sauce.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 550 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 550
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000016",
@@ -358,7 +462,12 @@
       "description": "Krunchies spaghetti pasta.",
       "image": "/products/pasta/spegiti.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 600 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 600
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000017",
@@ -367,7 +476,12 @@
       "description": "Paratha roll with malai boti filling.",
       "image": "/products/rolls/malai-boti.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 450 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000018",
@@ -376,7 +490,12 @@
       "description": "Paratha roll with chicken tika.",
       "image": "/products/rolls/tika.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000019",
@@ -385,7 +504,12 @@
       "description": "Twister-style patty roll.",
       "image": "/products/rolls/twister-patty.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000020",
@@ -394,7 +518,12 @@
       "description": "Paratha roll with chicken patty.",
       "image": "/products/rolls/chicken-patty.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000021",
@@ -403,7 +532,12 @@
       "description": "Paratha roll with chapli patty.",
       "image": "/products/rolls/chapli.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 200 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 200
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000022",
@@ -412,7 +546,12 @@
       "description": "Krunchies Arabic-style roll.",
       "image": "/products/rolls/arabic.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 500 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000023",
@@ -421,7 +560,12 @@
       "description": "Rich Shahi paratha roll.",
       "image": "/products/rolls/shahi.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 450 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000027",
@@ -430,70 +574,110 @@
       "description": "Krunchies special Spin Roll.",
       "image": "/products/rolls/spin.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 650 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 650
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000108",
       "category": "paratha-roll",
       "name": "Chicken Chies Pratha",
       "description": "Paratha with chicken and cheese.",
-      "image": "/products/rolls/chicken-cheese-pratha.webp",
+      "image": "/products/rolls/chicken-patty.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 350 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 350
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000109",
       "category": "paratha-roll",
       "name": "Chicken Crispey Pratha",
       "description": "Paratha with crispy chicken.",
-      "image": "/products/rolls/chicken-crispy-pratha.webp",
+      "image": "/products/rolls/chicken-raps.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 420 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 420
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000110",
       "category": "paratha-roll",
       "name": "Twister Pratha Roll",
       "description": "Twister-style paratha roll.",
-      "image": "/products/rolls/twister-pratha.webp",
+      "image": "/products/rolls/twister-patty.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 500 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000111",
       "category": "paratha-roll",
       "name": "Kabab Pratha",
       "description": "Paratha with kabab filling.",
-      "image": "/products/rolls/kabab-pratha.webp",
+      "image": "/products/rolls/bihari.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000112",
       "category": "paratha-roll",
       "name": "Chicken Showarma",
       "description": "Classic chicken shawarma.",
-      "image": "/products/rolls/chicken-showarma.webp",
+      "image": "/products/rolls/arabic.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000113",
       "category": "paratha-roll",
       "name": "Kabab Roll",
       "description": "Kabab roll with Krunchies sauce.",
-      "image": "/products/rolls/kabab-roll.webp",
+      "image": "/products/rolls/malai-boti.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000029",
       "category": "fried-chicken",
       "name": "Garlic Mayo Wings 8pc",
       "description": "Eight wings with garlic mayo.",
-      "image": "/products/fried-chicken/garlic-mayo-wings.webp",
+      "image": "/products/fried-chicken/hot-wings.webp",
       "featured": false,
-      "sizes": [{ "name": "8 Pieces", "price": 500 }]
+      "sizes": [
+        {
+          "name": "8 Pieces",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000030",
@@ -502,7 +686,12 @@
       "description": "Crispy chicken nuggets.",
       "image": "/products/fried-chicken/chicken-nuggets.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000031",
@@ -511,7 +700,12 @@
       "description": "Eight spicy hot wings.",
       "image": "/products/fried-chicken/hot-wings.webp",
       "featured": true,
-      "sizes": [{ "name": "8 Pieces", "price": 450 }]
+      "sizes": [
+        {
+          "name": "8 Pieces",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000032",
@@ -520,7 +714,12 @@
       "description": "Six smoky BBQ wings.",
       "image": "/products/fried-chicken/bbq-wings.webp",
       "featured": false,
-      "sizes": [{ "name": "6 Pieces", "price": 450 }]
+      "sizes": [
+        {
+          "name": "6 Pieces",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000033",
@@ -529,7 +728,12 @@
       "description": "Eight crispy spicy chicken bites.",
       "image": "/products/fried-chicken/hotshots.webp",
       "featured": false,
-      "sizes": [{ "name": "8 Pieces", "price": 350 }]
+      "sizes": [
+        {
+          "name": "8 Pieces",
+          "price": 350
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000035",
@@ -538,16 +742,26 @@
       "description": "Classic salted fries.",
       "image": "/products/fries/salted.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000115",
       "category": "fries",
       "name": "Garlic Mayo Fries",
       "description": "Fries tossed in garlic mayo.",
-      "image": "/products/fries/garlic-mayo.webp",
+      "image": "/products/fries/loaded.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 320 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 320
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000036",
@@ -556,7 +770,12 @@
       "description": "Fries tossed in Krunchies masala.",
       "image": "/products/fries/masala.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000037",
@@ -565,7 +784,12 @@
       "description": "Fries loaded with pizza toppings.",
       "image": "/products/fries/pizza.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 450 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000038",
@@ -574,7 +798,12 @@
       "description": "Loaded fries with sauces and toppings.",
       "image": "/products/fries/loaded.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 450 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000039",
@@ -583,7 +812,12 @@
       "description": "Toasted Mexican-style chicken sandwich.",
       "image": "/products/sandwiches/mexican.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 650 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 650
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000040",
@@ -592,25 +826,40 @@
       "description": "Toasted BBQ chicken sandwich.",
       "image": "/products/sandwiches/bbq.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 600 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 600
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000106",
       "category": "sandwich",
       "name": "Club Sandwich",
       "description": "Classic club sandwich.",
-      "image": "/products/sandwiches/club.webp",
+      "image": "/products/sandwiches/mexican.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 500 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000107",
       "category": "sandwich",
       "name": "Tika Sandwich",
       "description": "Toasted chicken tika sandwich.",
-      "image": "/products/sandwiches/tika.webp",
+      "image": "/products/sandwiches/bbq.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 500 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000042",
@@ -619,7 +868,12 @@
       "description": "Large crispy chicken zinger burger.",
       "image": "/products/burgers/mighty-zinger.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 450 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 450
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000043",
@@ -628,7 +882,12 @@
       "description": "Classic crispy chicken zinger burger.",
       "image": "/products/burgers/zinger.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 350 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 350
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000044",
@@ -637,7 +896,12 @@
       "description": "Chicken patty burger with sauce.",
       "image": "/products/burgers/chicken-patty.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000046",
@@ -646,7 +910,12 @@
       "description": "Crispy zinger burger with jalapenos.",
       "image": "/products/burgers/jalapeno-zinger.webp",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 400 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 400
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000048",
@@ -655,7 +924,12 @@
       "description": "Stacked Tower Burger.",
       "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=800&q=80",
       "featured": true,
-      "sizes": [{ "name": "Regular", "price": 400 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 400
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000049",
@@ -664,34 +938,54 @@
       "description": "Chicken tika burger.",
       "image": "/products/burgers/tikka.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000103",
       "category": "burger",
       "name": "Chicken Chese Burger",
       "description": "Chicken and cheese burger.",
-      "image": "/products/burgers/chicken-cheese.webp",
+      "image": "/products/burgers/chicken-patty.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000104",
       "category": "burger",
       "name": "Chicken Crispey Burger",
       "description": "Crispy chicken burger.",
-      "image": "/products/burgers/chicken-crispy.webp",
+      "image": "/products/burgers/zinger.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 320 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 320
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000105",
       "category": "burger",
       "name": "Doubal Patty Burger",
       "description": "Double patty burger.",
-      "image": "/products/burgers/double-patty.webp",
+      "image": "/products/burgers/mighty-zinger.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 380 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 380
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000096",
@@ -701,10 +995,22 @@
       "image": "/products/pizzas/party-and-jalapeno.webp",
       "featured": false,
       "sizes": [
-        { "name": "S", "price": 650 },
-        { "name": "M", "price": 1100 },
-        { "name": "L", "price": 1500 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "S",
+          "price": 650
+        },
+        {
+          "name": "M",
+          "price": 1100
+        },
+        {
+          "name": "L",
+          "price": 1500
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -715,10 +1021,22 @@
       "image": "/products/pizzas/chicken-tika.webp",
       "featured": true,
       "sizes": [
-        { "name": "S", "price": 650 },
-        { "name": "M", "price": 1100 },
-        { "name": "L", "price": 1500 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "S",
+          "price": 650
+        },
+        {
+          "name": "M",
+          "price": 1100
+        },
+        {
+          "name": "L",
+          "price": 1500
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -729,10 +1047,22 @@
       "image": "/products/pizzas/chicken-fajita.webp",
       "featured": true,
       "sizes": [
-        { "name": "S", "price": 650 },
-        { "name": "M", "price": 1100 },
-        { "name": "L", "price": 1500 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "S",
+          "price": 650
+        },
+        {
+          "name": "M",
+          "price": 1100
+        },
+        {
+          "name": "L",
+          "price": 1500
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -743,10 +1073,22 @@
       "image": "/products/pizzas/chicken-lover.webp",
       "featured": false,
       "sizes": [
-        { "name": "S", "price": 650 },
-        { "name": "M", "price": 1100 },
-        { "name": "L", "price": 1500 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "S",
+          "price": 650
+        },
+        {
+          "name": "M",
+          "price": 1100
+        },
+        {
+          "name": "L",
+          "price": 1500
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -754,13 +1096,25 @@
       "category": "pizza-regular",
       "name": "Cheese Lover",
       "description": "Cheese-loaded pizza.",
-      "image": "/products/pizzas/cheese-lover.webp",
+      "image": "/products/pizzas/chicken-lover.webp",
       "featured": false,
       "sizes": [
-        { "name": "S", "price": 650 },
-        { "name": "M", "price": 1100 },
-        { "name": "L", "price": 1500 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "S",
+          "price": 650
+        },
+        {
+          "name": "M",
+          "price": 1100
+        },
+        {
+          "name": "L",
+          "price": 1500
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -771,10 +1125,22 @@
       "image": "/products/pizzas/hot-and-spicy.webp",
       "featured": true,
       "sizes": [
-        { "name": "S", "price": 650 },
-        { "name": "M", "price": 1100 },
-        { "name": "L", "price": 1500 },
-        { "name": "XL", "price": 2000 }
+        {
+          "name": "S",
+          "price": 650
+        },
+        {
+          "name": "M",
+          "price": 1100
+        },
+        {
+          "name": "L",
+          "price": 1500
+        },
+        {
+          "name": "XL",
+          "price": 2000
+        }
       ]
     },
     {
@@ -782,27 +1148,42 @@
       "category": "pizza-cone",
       "name": "Chicken Chese Cone",
       "description": "Pizza cone with chicken and cheese.",
-      "image": "/products/pizza-cone/chicken-cheese.webp",
+      "image": "/products/pizzas/chicken-fajita.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 300 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 300
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000101",
       "category": "pizza-cone",
       "name": "B.B.Q Cone",
       "description": "Pizza cone with BBQ chicken.",
-      "image": "/products/pizza-cone/bbq.webp",
+      "image": "/products/pizzas/bbq-pizza.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000102",
       "category": "pizza-cone",
       "name": "Butter Chicken Cone",
       "description": "Pizza cone with butter chicken.",
-      "image": "/products/pizza-cone/butter-chicken.webp",
+      "image": "/products/pizzas/mughlai.webp",
       "featured": false,
-      "sizes": [{ "name": "Regular", "price": 400 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 400
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000058",
@@ -812,9 +1193,18 @@
       "image": "/products/pizzas/legend-malai.webp",
       "featured": true,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -825,9 +1215,18 @@
       "image": "/products/pizzas/krunchies-special.webp",
       "featured": true,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -838,9 +1237,18 @@
       "image": "/products/pizzas/bbq-pizza.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -851,9 +1259,18 @@
       "image": "/products/pizzas/kabab-stuff.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -861,12 +1278,21 @@
       "category": "special-pizza",
       "name": "Kabab Crown",
       "description": "Krunchies special — Kabab Crown.",
-      "image": "/products/pizzas/kabab-crown.webp",
+      "image": "/products/pizzas/kabab-stuff.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -877,9 +1303,18 @@
       "image": "/products/pizzas/bihari-kabab.webp",
       "featured": true,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -890,9 +1325,18 @@
       "image": "/products/pizzas/crown-crush.webp",
       "featured": true,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -903,9 +1347,18 @@
       "image": "/products/pizzas/kababish.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -916,9 +1369,18 @@
       "image": "/products/pizzas/rose-crown.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -929,9 +1391,18 @@
       "image": "/products/pizzas/lazania.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -942,9 +1413,18 @@
       "image": "/products/pizzas/mughlai.webp",
       "featured": true,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -955,9 +1435,18 @@
       "image": "/products/pizzas/kelazone.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -968,9 +1457,18 @@
       "image": "/products/pizzas/fifty-fifty.webp",
       "featured": true,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -978,12 +1476,21 @@
       "category": "special-pizza",
       "name": "Special Suprem Pizza",
       "description": "Special pizza — Special Suprem Pizza.",
-      "image": "/products/pizzas/special-suprem.webp",
+      "image": "/products/pizzas/krunchies-special.webp",
       "featured": false,
       "sizes": [
-        { "name": "M", "price": 1300 },
-        { "name": "L", "price": 1800 },
-        { "name": "XL", "price": 2400 }
+        {
+          "name": "M",
+          "price": 1300
+        },
+        {
+          "name": "L",
+          "price": 1800
+        },
+        {
+          "name": "XL",
+          "price": 2400
+        }
       ]
     },
     {
@@ -993,7 +1500,12 @@
       "description": "1 Zinger Burger, 5 Hot Wings and 1 Regular Drink.",
       "image": "/products/deals/deal-1.webp",
       "featured": true,
-      "sizes": [{ "name": "Deal", "price": 700 }]
+      "sizes": [
+        {
+          "name": "Deal",
+          "price": 700
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000125",
@@ -1002,7 +1514,12 @@
       "description": "1 Large Pizza, 1 Zinger Burger, 1 Regular Fries and 1 Regular Drink.",
       "image": "/products/deals/deal-2.webp",
       "featured": true,
-      "sizes": [{ "name": "Deal", "price": 2000 }]
+      "sizes": [
+        {
+          "name": "Deal",
+          "price": 2000
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000126",
@@ -1011,7 +1528,12 @@
       "description": "1 Large Pizza, 1 Small Pizza, 2 Zinger Burgers, 6 Chicken Nuggets and 1 Liter Drink.",
       "image": "/products/deals/deal-3.webp",
       "featured": true,
-      "sizes": [{ "name": "Deal", "price": 3000 }]
+      "sizes": [
+        {
+          "name": "Deal",
+          "price": 3000
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000127",
@@ -1020,7 +1542,12 @@
       "description": "1 XL Pizza, 1 Loaded Fries, 2 Zinger Burgers and 2.5 Liter Drink.",
       "image": "/products/deals/deal-4.webp",
       "featured": true,
-      "sizes": [{ "name": "Deal", "price": 3200 }]
+      "sizes": [
+        {
+          "name": "Deal",
+          "price": 3200
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000128",
@@ -1029,7 +1556,12 @@
       "description": "2 Medium Pizzas, 8 Hot Wings, 1 Loaded Pasta and 1.5 Liter Drink.",
       "image": "/products/deals/deal-5.webp",
       "featured": true,
-      "sizes": [{ "name": "Deal", "price": 3500 }]
+      "sizes": [
+        {
+          "name": "Deal",
+          "price": 3500
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000129",
@@ -1038,7 +1570,12 @@
       "description": "2 Large Pizzas, 4 Zinger Burgers, 2 Tika Rolls and 2 x 1.5 Liter Drink.",
       "image": "/products/deals/birthday.webp",
       "featured": true,
-      "sizes": [{ "name": "Deal", "price": 5000 }]
+      "sizes": [
+        {
+          "name": "Deal",
+          "price": 5000
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000081",
@@ -1048,7 +1585,12 @@
       "image": "/products/cold-drinks/regular-drink.webp",
       "featured": false,
       "requiresDrinkFlavor": false,
-      "sizes": [{ "name": "Regular", "price": 90 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 90
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000082",
@@ -1058,7 +1600,12 @@
       "image": "/products/cold-drinks/500ml-drink.webp",
       "featured": false,
       "requiresDrinkFlavor": true,
-      "sizes": [{ "name": "Regular", "price": 120 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 120
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000083",
@@ -1068,7 +1615,12 @@
       "image": "/products/cold-drinks/1-liter-drink.webp",
       "featured": false,
       "requiresDrinkFlavor": true,
-      "sizes": [{ "name": "Regular", "price": 180 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 180
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000084",
@@ -1078,7 +1630,12 @@
       "image": "/products/cold-drinks/1.5-liter-drink.webp",
       "featured": false,
       "requiresDrinkFlavor": true,
-      "sizes": [{ "name": "Regular", "price": 200 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 200
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000085",
@@ -1088,7 +1645,12 @@
       "image": "/products/cold-drinks/2.25-liter-drink.webp",
       "featured": false,
       "requiresDrinkFlavor": true,
-      "sizes": [{ "name": "Regular", "price": 250 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 250
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000086",
@@ -1098,7 +1660,12 @@
       "image": "/products/cold-drinks/tin.webp",
       "featured": false,
       "requiresDrinkFlavor": false,
-      "sizes": [{ "name": "Regular", "price": 120 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 120
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000087",
@@ -1108,7 +1675,12 @@
       "image": "/products/cold-drinks/sting.webp",
       "featured": false,
       "requiresDrinkFlavor": false,
-      "sizes": [{ "name": "Regular", "price": 140 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 140
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000088",
@@ -1118,7 +1690,12 @@
       "image": "/products/cold-drinks/mineral-water-small.webp",
       "featured": false,
       "requiresDrinkFlavor": false,
-      "sizes": [{ "name": "Regular", "price": 60 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 60
+        }
+      ]
     },
     {
       "id": "20000000-0000-4000-8000-000000000089",
@@ -1128,7 +1705,12 @@
       "image": "/products/cold-drinks/mineral-water-large.webp",
       "featured": false,
       "requiresDrinkFlavor": false,
-      "sizes": [{ "name": "Regular", "price": 120 }]
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 120
+        }
+      ]
     }
   ]
 }
